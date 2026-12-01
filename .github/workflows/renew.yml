@@ -22,7 +22,7 @@ jobs:
       - name: 📅 日期检查
         id: check
         run: |
-          START="2026-09-29"
+          START="2026-12-01"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "should_run=true" >> $GITHUB_OUTPUT
             exit 0
